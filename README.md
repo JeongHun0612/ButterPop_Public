@@ -4,9 +4,9 @@
 
 스퀴시를 떨어뜨리고, 손으로 쳐 올려 다양한 스테이지 오브젝트 위에 안착시키는 게임입니다.
 
-**Google Play·앱인토스 출시 · gamescom asia 2026 전시**
+**누적 다운로드 6,500회 이상 · Google Play·앱인토스 출시 · gamescom asia 2026 전시**
 
-4인 팀에서 메인 클라이언트 개발을 담당했으며, 소프트바디와 스테이지 제작 도구를 구현했습니다. 플랫폼별 광고·결제·저장·리더보드·애널리틱스 서비스도 구현하고 연동했습니다.
+4인 팀에서 클라이언트 개발을 전담했으며, 소프트바디와 스테이지 제작 도구를 구현했습니다. 플랫폼별 광고·결제·저장·리더보드·애널리틱스 서비스도 구현하고 연동했습니다.
 
 - <img src="media/icons/google-play.png" width="20" height="20" alt="Google Play"> [Google Play](https://play.google.com/store/apps/details?id=com.fruitsghost.butterpop)
 - <img src="media/icons/pdf.svg" width="20" height="20" alt="PDF"> [상세 기술 포트폴리오 (PDF)](media/portfolio.pdf)
@@ -19,8 +19,8 @@
 | 항목 | 내용 |
 |---|---|
 | 개발 기간 | 2026.06 ~ 2026.09, 3개월 |
-| 팀 구성 | 4인: 기획 · 아트 · 마케팅 · 개발 |
-| 담당 역할 | 메인 클라이언트 개발 |
+| 팀 구성 | 4인 (개발1 · 기획1 · 아트1 · 마케터1) |
+| 담당 역할 | 클라이언트 개발 전담 |
 | 엔진 · 언어 | Unity 6 · URP · C# |
 | 플랫폼 | Android (Google Play) / WebGL (앱인토스) |
 | 주요 기술 | Unity 2D Physics, 런타임 Mesh, ScriptableObject, UniTask, Addressables, DOTween |
@@ -41,7 +41,7 @@
 
 ### 2. 스테이지 제작 도구
 
-기획자가 오브젝트 배치와 카메라 설정을 편집하고 Scene View에서 확인할 수 있는 제작 도구를 개발했습니다. 편집 결과를 `StageDataSO`로 저장하고 런타임에서 재구성하는 흐름으로 **50개 스테이지를 제작하고 플레이 환경에서 검증**했습니다.
+기획자가 오브젝트 배치와 카메라 설정을 편집하고 Scene View에서 확인할 수 있는 제작 도구를 개발했습니다. 편집 결과를 `StageDataSO`로 저장하고 런타임에서 재구성하는 흐름으로 **100개 스테이지를 제작하고 플레이 환경에서 검증**했습니다.
 
 ![Stage Maker 작업 데이터와 Scene View 프리뷰를 함께 편집하는 시연](media/stage-maker.gif)
 
